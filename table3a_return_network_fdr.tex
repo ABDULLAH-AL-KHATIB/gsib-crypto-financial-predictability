@@ -1,0 +1,36 @@
+\begin{tabular}{llrrrrrrrlrrrr}
+\toprule
+source & target & p\_value & observed\_statistic & partial\_r2 & cohens\_f2 & transfer\_entropy\_nats & transfer\_entropy\_bits & z\_score & conditional\_null & lag & p\_value\_fdr & is\_causal & is\_causal\_fdr \\
+\midrule
+TNX\_chg & SP500\_ret & 0.0070 & 0.0308 & 0.0308 & 0.0317 & 0.0156 & 0.0225 & 1.8294 & residual & 2 & 0.1050 & True & False \\
+TNX\_chg & GOLD\_ret & 0.0070 & 0.0138 & 0.0138 & 0.0140 & 0.0069 & 0.0100 & 2.7782 & residual & 2 & 0.1050 & True & False \\
+BRENT\_ret & GOLD\_ret & 0.0690 & 0.0082 & 0.0082 & 0.0083 & 0.0041 & 0.0060 & 1.3674 & residual & 2 & 0.3900 & False & False \\
+BRENT\_ret & TNX\_chg & 0.0760 & 0.0056 & 0.0056 & 0.0056 & 0.0028 & 0.0040 & 1.0997 & residual & 2 & 0.3900 & False & False \\
+SP500\_ret & GOLD\_ret & 0.0800 & 0.0039 & 0.0039 & 0.0040 & 0.0020 & 0.0028 & 1.2767 & residual & 2 & 0.3900 & False & False \\
+BRENT\_ret & SP500\_ret & 0.0800 & 0.0057 & 0.0057 & 0.0057 & 0.0029 & 0.0041 & 1.0647 & residual & 2 & 0.3900 & False & False \\
+TNX\_chg & BTC\_ret & 0.1010 & 0.0169 & 0.0169 & 0.0172 & 0.0085 & 0.0123 & 1.0844 & residual & 2 & 0.3900 & False & False \\
+GOLD\_ret & BRENT\_ret & 0.1160 & 0.0087 & 0.0087 & 0.0087 & 0.0044 & 0.0063 & 0.8430 & residual & 2 & 0.3900 & False & False \\
+BTC\_ret & SP500\_ret & 0.1170 & 0.0115 & 0.0115 & 0.0116 & 0.0058 & 0.0083 & 0.9550 & residual & 2 & 0.3900 & False & False \\
+GOLD\_ret & BTC\_ret & 0.1470 & 0.0051 & 0.0051 & 0.0052 & 0.0026 & 0.0037 & 0.3342 & residual & 2 & 0.4118 & False & False \\
+SP500\_ret & BRENT\_ret & 0.1510 & 0.0159 & 0.0159 & 0.0162 & 0.0080 & 0.0116 & 0.8734 & residual & 2 & 0.4118 & False & False \\
+VIX\_chg & BRENT\_ret & 0.1650 & 0.0042 & 0.0042 & 0.0042 & 0.0021 & 0.0031 & 0.8012 & residual & 2 & 0.4125 & False & False \\
+BTC\_ret & VIX\_chg & 0.1890 & 0.0069 & 0.0069 & 0.0070 & 0.0035 & 0.0050 & 0.8822 & residual & 2 & 0.4179 & False & False \\
+SP500\_ret & BTC\_ret & 0.1950 & 0.0143 & 0.0143 & 0.0145 & 0.0072 & 0.0104 & 0.6601 & residual & 2 & 0.4179 & False & False \\
+VIX\_chg & BTC\_ret & 0.2640 & 0.0030 & 0.0030 & 0.0030 & 0.0015 & 0.0021 & 0.3791 & residual & 2 & 0.5224 & False & False \\
+GOLD\_ret & TNX\_chg & 0.2810 & 0.0071 & 0.0071 & 0.0072 & 0.0036 & 0.0052 & 0.4855 & residual & 2 & 0.5224 & False & False \\
+TNX\_chg & VIX\_chg & 0.2960 & 0.0026 & 0.0026 & 0.0026 & 0.0013 & 0.0019 & 0.4172 & residual & 2 & 0.5224 & False & False \\
+BRENT\_ret & VIX\_chg & 0.3940 & 0.0008 & 0.0008 & 0.0008 & 0.0004 & 0.0006 & 0.2689 & residual & 2 & 0.6567 & False & False \\
+BTC\_ret & GOLD\_ret & 0.4550 & 0.0002 & 0.0002 & 0.0002 & 0.0001 & 0.0001 & 0.1703 & residual & 2 & 0.7184 & False & False \\
+TNX\_chg & BRENT\_ret & 0.4850 & 0.0070 & 0.0070 & 0.0071 & 0.0035 & 0.0051 & 0.2024 & residual & 2 & 0.7275 & False & False \\
+SP500\_ret & VIX\_chg & 0.5140 & -0.0050 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & -0.0133 & residual & 2 & 0.7343 & False & False \\
+VIX\_chg & TNX\_chg & 0.5860 & 0.0023 & 0.0023 & 0.0024 & 0.0012 & 0.0017 & -0.0871 & residual & 2 & 0.7839 & False & False \\
+BTC\_ret & BRENT\_ret & 0.6010 & -0.0061 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0166 & residual & 2 & 0.7839 & False & False \\
+BRENT\_ret & BTC\_ret & 0.7930 & -0.0263 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & -0.2278 & residual & 2 & 0.9341 & False & False \\
+GOLD\_ret & VIX\_chg & 0.7940 & -0.0084 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & -0.5305 & residual & 2 & 0.9341 & False & False \\
+BTC\_ret & TNX\_chg & 0.8100 & -0.0037 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & -0.7564 & residual & 2 & 0.9341 & False & False \\
+SP500\_ret & TNX\_chg & 0.8780 & -0.0085 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & -1.0567 & residual & 2 & 0.9341 & False & False \\
+GOLD\_ret & SP500\_ret & 0.8860 & -0.0205 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & -1.2771 & residual & 2 & 0.9341 & False & False \\
+VIX\_chg & SP500\_ret & 0.9030 & -0.0254 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & -1.0269 & residual & 2 & 0.9341 & False & False \\
+VIX\_chg & GOLD\_ret & 0.9850 & -0.0141 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & -2.6410 & residual & 2 & 0.9850 & False & False \\
+\bottomrule
+\end{tabular}

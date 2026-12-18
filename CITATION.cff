@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this replication software, please cite the archived version and the associated paper."
+title: "Replication code for Crypto-Financial Predictability and Global Bank Equity Volatility"
+version: 1.0.0
+date-released: 2026-12-18
+authors:
+  - family-names: "Al khatib"
+    given-names: "Abdullah Mohammad Ghazi"
+    affiliation: "Department of Banking and Financial Institutions, Faculty of Administrative Sciences, Al-Sham Private University, Al-Tal, Syrian Arab Republic"
+abstract: >-
+  Replication code and aggregated outputs for a study of conditional nonlinear predictive
+  linkages among macro-financial markets, Bitcoin, Brent futures, and ten global systemically
+  important bank equities. The public archive excludes Yahoo Finance observation-level data
+  and documents how researchers can independently retrieve the input series.
+keywords:
+  - global systemically important banks
+  - Bitcoin
+  - Brent futures
+  - nonlinear predictability
+  - range volatility
+  - permutation inference

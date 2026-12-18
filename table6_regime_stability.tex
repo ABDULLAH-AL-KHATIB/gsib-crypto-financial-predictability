@@ -1,0 +1,12 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+Regime & Link & Obs & p\_value & is\_causal & S\_obs & TE\_nats & entity\_improved\_ratio \\
+\midrule
+Regime 1: COVID \& Liquidity (2020–2021) & VIX\_level -> Bank\_Vol & 5040 & 0.0010 & True & 0.0785 & 0.0409 & 0.9000 \\
+Regime 1: COVID \& Liquidity (2020–2021) & BTC\_vol -> Bank\_Vol & 5040 & 0.0010 & True & 0.0393 & 0.0200 & 1.0000 \\
+Regime 2: Rate Hikes \& SVB Crisis (2022–2023) & VIX\_level -> Bank\_Vol & 5010 & 0.0010 & True & 0.0859 & 0.0449 & 1.0000 \\
+Regime 2: Rate Hikes \& SVB Crisis (2022–2023) & BTC\_vol -> Bank\_Vol & 5010 & 0.9980 & False & -0.0171 & 0.0000 & 0.1000 \\
+Regime 3: Post-Tightening \& ETF Era (2024–2026) & VIX\_level -> Bank\_Vol & 7310 & 0.0010 & True & 0.1894 & 0.1050 & 1.0000 \\
+Regime 3: Post-Tightening \& ETF Era (2024–2026) & BTC\_vol -> Bank\_Vol & 7310 & 0.0230 & True & 0.0058 & 0.0029 & 0.6000 \\
+\bottomrule
+\end{tabular}

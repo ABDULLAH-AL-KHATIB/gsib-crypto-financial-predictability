@@ -1,0 +1,16 @@
+Hypothesis,Estimator,p_value,is_causal,S_obs,partial_r2,TE_nats,z_score,entity_improved_ratio
+"VIX_level -> Bank_Vol | Mkt, Rates",random_forest,0.652,False,-0.01061464609648553,0.0,0.0,-0.3368901725261883,0.4
+"VIX_level -> Bank_Vol | Mkt, Rates",xgboost,0.001,True,0.01631343855473671,0.01631343855473671,0.008223983894812777,12.136573516721523,0.8
+"VIX_level -> Bank_Vol | Mkt, Rates",hist_gradient_boosting,0.001,True,0.011021860434310785,0.011021860434310785,0.005541525588684494,2.8126973862890563,0.6
+"VIX_level -> Bank_Vol | Mkt, Rates",res_mlp,0.36,False,-0.005734097310248499,0.0,0.0,0.5182019859278437,0.5
+"VIX_level -> Bank_Vol | Mkt, Rates",cnn_lstm,0.02,True,0.013679154076031564,0.013679154076031564,0.0068867878827700915,2.2514798185409735,0.7
+"BTC_vol -> Bank_Vol | Mkt, VIX, Rates",random_forest,1.0,False,-0.01495571749309567,0.0,0.0,-3.2361452726510564,0.0
+"BTC_vol -> Bank_Vol | Mkt, VIX, Rates",xgboost,0.676,False,-0.0020823155024394923,0.0,0.0,-0.46212463631373873,0.1
+"BTC_vol -> Bank_Vol | Mkt, VIX, Rates",hist_gradient_boosting,0.372,False,-0.0024919166827318245,0.0,0.0,0.35752796859364594,0.2
+"BTC_vol -> Bank_Vol | Mkt, VIX, Rates",res_mlp,0.98,False,-0.04758356326473883,0.0,0.0,-2.2560027440268224,0.0
+"BTC_vol -> Bank_Vol | Mkt, VIX, Rates",cnn_lstm,0.76,False,-0.004220530655512315,0.0,0.0,-0.7661417333597099,0.4
+"BRENT_vol -> Bank_Vol | Mkt, VIX, Rates",random_forest,0.992,False,-0.019185240548017592,0.0,0.0,-3.22890924472444,0.0
+"BRENT_vol -> Bank_Vol | Mkt, VIX, Rates",xgboost,1.0,False,-0.0073752860270718265,0.0,0.0,-4.584228449343904,0.0
+"BRENT_vol -> Bank_Vol | Mkt, VIX, Rates",hist_gradient_boosting,0.981,False,-0.010319986374022674,0.0,0.0,-2.1887299150353177,0.0
+"BRENT_vol -> Bank_Vol | Mkt, VIX, Rates",res_mlp,1.0,False,-0.10215304082377015,0.0,0.0,-5.2070266363092435,0.0
+"BRENT_vol -> Bank_Vol | Mkt, VIX, Rates",cnn_lstm,1.0,False,-0.03889507189050968,0.0,0.0,-4.275810389617104,0.0

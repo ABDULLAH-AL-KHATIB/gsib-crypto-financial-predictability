@@ -1,0 +1,30 @@
+\begin{tabular}{llrrrrr}
+\toprule
+Hypothesis & Estimator & p\_value & is\_causal & S\_obs & partial\_r2 & TE\_bits \\
+\midrule
+BTC\_ret -> SP500\_ret | Z & Linear VAR (Pairwise) & 0.0199 & True & NaN & NaN & NaN \\
+BTC\_ret -> SP500\_ret | Z & xgboost & 0.0720 & False & 0.0451 & 0.0451 & 0.0333 \\
+BTC\_ret -> SP500\_ret | Z & hist\_gradient\_boosting & 0.4110 & False & 0.0028 & 0.0028 & 0.0020 \\
+BTC\_ret -> SP500\_ret | Z & kernel\_ridge & 0.1800 & False & 0.0034 & 0.0034 & 0.0024 \\
+BTC\_ret -> SP500\_ret | Z & res\_mlp & 0.9800 & False & -0.0995 & 0.0000 & 0.0000 \\
+BTC\_ret -> SP500\_ret | Z & cnn\_lstm & 0.2600 & False & -0.0012 & 0.0000 & 0.0000 \\
+SP500\_ret -> BTC\_ret | Z & Linear VAR (Pairwise) & 0.3618 & False & NaN & NaN & NaN \\
+SP500\_ret -> BTC\_ret | Z & xgboost & 0.2830 & False & 0.0114 & 0.0114 & 0.0083 \\
+SP500\_ret -> BTC\_ret | Z & hist\_gradient\_boosting & 0.8730 & False & -0.0154 & 0.0000 & 0.0000 \\
+SP500\_ret -> BTC\_ret | Z & kernel\_ridge & 0.2460 & False & 0.0122 & 0.0122 & 0.0089 \\
+SP500\_ret -> BTC\_ret | Z & res\_mlp & 0.5600 & False & 0.0536 & 0.0536 & 0.0398 \\
+SP500\_ret -> BTC\_ret | Z & cnn\_lstm & 0.4600 & False & 0.0066 & 0.0066 & 0.0048 \\
+VIX\_chg -> SP500\_ret | Z & Linear VAR (Pairwise) & 0.0022 & True & NaN & NaN & NaN \\
+VIX\_chg -> SP500\_ret | Z & xgboost & 0.9020 & False & -0.0254 & 0.0000 & 0.0000 \\
+VIX\_chg -> SP500\_ret | Z & hist\_gradient\_boosting & 0.9840 & False & -0.0197 & 0.0000 & 0.0000 \\
+VIX\_chg -> SP500\_ret | Z & kernel\_ridge & 0.4410 & False & -0.0039 & 0.0000 & 0.0000 \\
+VIX\_chg -> SP500\_ret | Z & res\_mlp & 0.9800 & False & -0.1038 & 0.0000 & 0.0000 \\
+VIX\_chg -> SP500\_ret | Z & cnn\_lstm & 0.2000 & False & 0.0129 & 0.0129 & 0.0093 \\
+BRENT\_ret -> SP500\_ret | Z & Linear VAR (Pairwise) & 0.3539 & False & NaN & NaN & NaN \\
+BRENT\_ret -> SP500\_ret | Z & xgboost & 0.1930 & False & 0.0088 & 0.0088 & 0.0064 \\
+BRENT\_ret -> SP500\_ret | Z & hist\_gradient\_boosting & 0.9140 & False & -0.0189 & 0.0000 & 0.0000 \\
+BRENT\_ret -> SP500\_ret | Z & kernel\_ridge & 0.1920 & False & 0.0250 & 0.0250 & 0.0182 \\
+BRENT\_ret -> SP500\_ret | Z & res\_mlp & 0.3800 & False & -0.0028 & 0.0000 & 0.0000 \\
+BRENT\_ret -> SP500\_ret | Z & cnn\_lstm & 0.3800 & False & -0.0045 & 0.0000 & 0.0000 \\
+\bottomrule
+\end{tabular}

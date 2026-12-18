@@ -1,0 +1,17 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+Specification & Estimator & Lag & p\_value & is\_causal & S\_obs & TE\_nats & entity\_improved\_ratio \\
+\midrule
+Baseline (residual, lag=2, demean, entity\_equal) & xgboost & 2 & 0.0010 & True & 0.0163 & 0.0082 & 0.8000 \\
+Cond. Null: k-NN (k=7) & xgboost & 2 & 0.0010 & True & 0.0163 & 0.0082 & 0.8000 \\
+Cond. Null: Unconditional & xgboost & 2 & 0.0010 & True & 0.0163 & 0.0082 & 0.8000 \\
+Lag Order: lag=1 & xgboost & 1 & 0.0010 & True & 0.0897 & 0.0470 & 1.0000 \\
+Lag Order: lag='auto' & xgboost & 5 & 0.5940 & False & -0.0008 & 0.0000 & 0.7000 \\
+Bootstrap: Stationary & xgboost & 2 & 0.0010 & True & 0.0163 & 0.0082 & 0.8000 \\
+Fixed Effects: dummies & xgboost & 2 & 0.0010 & True & 0.0111 & 0.0056 & 0.7000 \\
+Weighting: pooled & xgboost & 2 & 0.0010 & True & 0.0163 & 0.0082 & 0.8000 \\
+Alt. Proxy: |Return| & xgboost & 2 & 0.0010 & True & 0.0468 & 0.0240 & 0.9000 \\
+DL Sensitivity: res\_mlp (warm\_start=False) & res\_mlp & 2 & 0.3600 & False & -0.0057 & 0.0000 & 0.5000 \\
+DL Sensitivity: res\_mlp (warm\_start=True) & res\_mlp & 2 & 0.1800 & False & -0.0057 & 0.0000 & 0.5000 \\
+\bottomrule
+\end{tabular}

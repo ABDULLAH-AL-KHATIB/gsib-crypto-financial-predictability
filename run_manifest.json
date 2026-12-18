@@ -1,0 +1,43 @@
+{
+  "release_version": "1.0.0",
+  "archived_run_timestamp_utc": "2026-12-18T09:52:22.926536+00:00",
+  "python": "3.13.16",
+  "seed": 42,
+  "provider": "Yahoo Finance via yfinance",
+  "auto_adjust": true,
+  "date_start_inclusive": "2020-01-01",
+  "date_end_exclusive": "2026-12-01",
+  "common_sample_start": "2020-01-03",
+  "common_sample_end": "2026-11-30",
+  "n_common_dates": 1736,
+  "n_bank_day_records": 17360,
+  "permutations": {
+    "main_non_neural": 999,
+    "volatility_network_and_bidirectional": 1999,
+    "neural_gpu_run": 49,
+    "neural_cpu_fallback": 29
+  },
+  "macro_tickers": {
+    "SP500": "^GSPC",
+    "VIX": "^VIX",
+    "TNX": "^TNX",
+    "BTC": "BTC-USD",
+    "GOLD": "GC=F",
+    "BRENT": "BZ=F"
+  },
+  "bank_tickers": [
+    "JPM",
+    "BAC",
+    "C",
+    "WFC",
+    "GS",
+    "MS",
+    "HSBC",
+    "UBS",
+    "BCS",
+    "DB"
+  ],
+  "public_archive_excludes_observation_level_data": true,
+  "doi": null,
+  "github_repository_url": null
+}

@@ -1,0 +1,12 @@
+Specification,Estimator,Lag,p_value,is_causal,S_obs,TE_nats,entity_improved_ratio
+"Baseline (residual, lag=2, demean, entity_equal)",xgboost,2,0.001,True,0.01631343855473671,0.008223983894812777,0.8
+Cond. Null: k-NN (k=7),xgboost,2,0.001,True,0.01631343855473671,0.008223983894812777,0.8
+Cond. Null: Unconditional,xgboost,2,0.001,True,0.01631343855473671,0.008223983894812777,0.8
+Lag Order: lag=1,xgboost,1,0.001,True,0.0896607350554931,0.04696896516539353,1.0
+Lag Order: lag='auto',xgboost,5,0.594,False,-0.0008004930815435266,0.0,0.7
+Bootstrap: Stationary,xgboost,2,0.001,True,0.01631343855473671,0.008223983894812777,0.8
+Fixed Effects: dummies,xgboost,2,0.001,True,0.011100478037976522,0.005581274055051037,0.7
+Weighting: pooled,xgboost,2,0.001,True,0.0163134107461253,0.008223969759918525,0.8
+Alt. Proxy: |Return|,xgboost,2,0.001,True,0.046812282863551366,0.023971709882721834,0.9
+DL Sensitivity: res_mlp (warm_start=False),res_mlp,2,0.36,False,-0.005734097310248499,0.0,0.5
+DL Sensitivity: res_mlp (warm_start=True),res_mlp,2,0.18,False,-0.005734097310248499,0.0,0.5

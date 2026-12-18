@@ -1,0 +1,7 @@
+Result,B,Inferred exceedances,Reported p,CP95 lower,CP95 upper,CP 95% interval,Count source
+Network: VIX -> S&P 500 range volatility,1999,0,0.0005,0.0,0.0018436607739238098,"[0.00000000, 0.00184366]",inferred from archived plus-one p-value; raw count vector unavailable
+Network: S&P 500 range volatility -> TNX,1999,3,0.002,0.00030959780171603015,0.004379506700073927,"[0.00030960, 0.00437951]",inferred from archived plus-one p-value; raw count vector unavailable
+Panel: VIX -> Bank (XGBoost),999,0,0.001,0.0,0.003685762865739383,"[0.00000000, 0.00368576]",inferred from archived plus-one p-value; raw count vector unavailable
+Panel: VIX -> Bank (HistGB),999,0,0.001,0.0,0.003685762865739383,"[0.00000000, 0.00368576]",inferred from archived plus-one p-value; raw count vector unavailable
+Panel: VIX -> Bank (CNN-LSTM),49,0,0.02,0.0,0.07251926366427738,"[0.00000000, 0.07251926]",inferred from archived plus-one p-value; raw count vector unavailable
+Regime 3: Bitcoin volatility -> Bank,999,22,0.023,0.013851316084656902,0.03315262807753545,"[0.01385132, 0.03315263]",inferred from archived plus-one p-value; raw count vector unavailable

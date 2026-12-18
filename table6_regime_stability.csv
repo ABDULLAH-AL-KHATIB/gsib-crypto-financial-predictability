@@ -1,0 +1,7 @@
+Regime,Link,Obs,p_value,is_causal,S_obs,TE_nats,entity_improved_ratio
+Regime 1: COVID & Liquidity (2020–2021),VIX_level -> Bank_Vol,5040,0.001,True,0.078473443942435,0.040861841997134225,0.9
+Regime 1: COVID & Liquidity (2020–2021),BTC_vol -> Bank_Vol,5040,0.001,True,0.03926366465298044,0.020027636270204697,1.0
+Regime 2: Rate Hikes & SVB Crisis (2022–2023),VIX_level -> Bank_Vol,5010,0.001,True,0.08591851894528642,0.04491778186979503,1.0
+Regime 2: Rate Hikes & SVB Crisis (2022–2023),BTC_vol -> Bank_Vol,5010,0.998,False,-0.01712701474998495,0.0,0.1
+Regime 3: Post-Tightening & ETF Era (2024–2026),VIX_level -> Bank_Vol,7310,0.001,True,0.1893579090278502,0.10496432021846394,1.0
+Regime 3: Post-Tightening & ETF Era (2024–2026),BTC_vol -> Bank_Vol,7310,0.023,True,0.0058350629389124905,0.0029260767169257897,0.6

@@ -1,0 +1,26 @@
+{
+  "provider": "Yahoo Finance via yfinance",
+  "macro_tickers": {
+    "SP500": "^GSPC",
+    "VIX": "^VIX",
+    "TNX": "^TNX",
+    "BTC": "BTC-USD",
+    "GOLD": "GC=F",
+    "BRENT": "BZ=F"
+  },
+  "banks": [
+    "JPM",
+    "BAC",
+    "C",
+    "WFC",
+    "GS",
+    "MS",
+    "HSBC",
+    "UBS",
+    "BCS",
+    "DB"
+  ],
+  "start_date_inclusive": "2020-01-01",
+  "end_date_exclusive": "2026-12-01",
+  "auto_adjust": true
+}

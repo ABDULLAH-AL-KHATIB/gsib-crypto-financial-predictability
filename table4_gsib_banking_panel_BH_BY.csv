@@ -1,0 +1,16 @@
+Hypothesis,Estimator,p_value,is_causal,S_obs,partial_r2,TE_nats,z_score,entity_improved_ratio,q_BH_15,q_BY_15
+"VIX_level -> Bank_Vol | Mkt, Rates",random_forest,0.652,False,-0.0106146460964855,0.0,0.0,-0.3368901725261883,0.4,1.0,1.0
+"VIX_level -> Bank_Vol | Mkt, Rates",xgboost,0.001,True,0.0163134385547367,0.0163134385547367,0.0082239838948127,12.136573516721525,0.8,0.0075,0.02488671744921745
+"VIX_level -> Bank_Vol | Mkt, Rates",hist_gradient_boosting,0.001,True,0.0110218604343107,0.0110218604343107,0.0055415255886844,2.8126973862890563,0.6,0.0075,0.02488671744921745
+"VIX_level -> Bank_Vol | Mkt, Rates",res_mlp,0.36,False,-0.0057340973102484,0.0,0.0,0.5182019859278437,0.5,1.0,1.0
+"VIX_level -> Bank_Vol | Mkt, Rates",cnn_lstm,0.02,True,0.0136791540760315,0.0136791540760315,0.00688678788277,2.251479818540973,0.7,0.09999999999999999,0.3318228993228993
+"BTC_vol -> Bank_Vol | Mkt, VIX, Rates",random_forest,1.0,False,-0.0149557174930956,0.0,0.0,-3.2361452726510564,0.0,1.0,1.0
+"BTC_vol -> Bank_Vol | Mkt, VIX, Rates",xgboost,0.676,False,-0.0020823155024394,0.0,0.0,-0.4621246363137387,0.1,1.0,1.0
+"BTC_vol -> Bank_Vol | Mkt, VIX, Rates",hist_gradient_boosting,0.372,False,-0.0024919166827318,0.0,0.0,0.3575279685936459,0.2,1.0,1.0
+"BTC_vol -> Bank_Vol | Mkt, VIX, Rates",res_mlp,0.98,False,-0.0475835632647388,0.0,0.0,-2.2560027440268224,0.0,1.0,1.0
+"BTC_vol -> Bank_Vol | Mkt, VIX, Rates",cnn_lstm,0.76,False,-0.0042205306555123,0.0,0.0,-0.7661417333597099,0.4,1.0,1.0
+"BRENT_vol -> Bank_Vol | Mkt, VIX, Rates",random_forest,0.992,False,-0.0191852405480175,0.0,0.0,-3.22890924472444,0.0,1.0,1.0
+"BRENT_vol -> Bank_Vol | Mkt, VIX, Rates",xgboost,1.0,False,-0.0073752860270718,0.0,0.0,-4.584228449343904,0.0,1.0,1.0
+"BRENT_vol -> Bank_Vol | Mkt, VIX, Rates",hist_gradient_boosting,0.981,False,-0.0103199863740226,0.0,0.0,-2.1887299150353177,0.0,1.0,1.0
+"BRENT_vol -> Bank_Vol | Mkt, VIX, Rates",res_mlp,1.0,False,-0.1021530408237701,0.0,0.0,-5.207026636309244,0.0,1.0,1.0
+"BRENT_vol -> Bank_Vol | Mkt, VIX, Rates",cnn_lstm,1.0,False,-0.0388950718905096,0.0,0.0,-4.275810389617104,0.0,1.0,1.0
